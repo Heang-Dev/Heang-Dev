@@ -72,6 +72,21 @@ I'm Mengheang, a full-stack developer in Phnom Penh, Cambodia. I build the whole
 
 ---
 
+## 🚧 In progress
+
+<table>
+  <tr>
+    <td valign="top">
+      <h3>🔳 QR Studio <img src="https://img.shields.io/badge/status-in%20development-E32B3C?style=flat-square" alt="In development" align="right"/></h3>
+      <p>A small, very customizable QR code generator that runs entirely in your browser: links, Wi-Fi, contacts and more, with styled dots and corners, colours, logos, "Scan me" frames and an official-style <b>KHQR</b> frame. Download as PNG or SVG, in English or Khmer, and install it on your phone.</p>
+      <p><code>Next.js</code> <code>Tailwind CSS</code> <code>shadcn/ui</code> <code>TypeScript</code> <code>Bun</code> <code>PWA</code></p>
+      <p><sub>Open source on GitHub when v1 launches.</sub></p>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## 🛠️ Tech stack
 
 <p align="center">
