@@ -28,8 +28,7 @@
 
 I'm Mengheang, a full-stack developer in Phnom Penh, Cambodia. I build the whole thing: Laravel back ends, Next.js and Vue front ends, Flutter apps and Electron desktop apps, and I care as much about the database schema as the button hover state.
 
-- 💼 **Full-stack developer at [Thalias Hospitality](https://thalias.com.kh)**: the customer app, website, staff app and ABA mini app behind the group's restaurants
-- 💳 Shipped **ABA PayWay end to end**, Counter Pay, a $50-capped wallet for NBC compliance and a full **Khmer** version of the website
+- 💳 Experienced with **payment flows** (ABA PayWay, KHQR), realtime ordering and **Khmer-first** interfaces
 - 🎬 Building **[Kroma Studio](https://heang-dev.github.io/kroma/)**, a free app that turns any video into a Khmer video
 - 🎓 **BSc Computer Science**, Asia Euro University · **Claude 101** (Anthropic) · **Intro to Cybersecurity** (Cisco)
 - 🤝 Open to **freelance** work: web apps, payment flows and dashboards
@@ -47,10 +46,10 @@ I'm Mengheang, a full-stack developer in Phnom Penh, Cambodia. I build the whole
       <p><code>Electron</code> <code>React</code> <code>TypeScript</code> <code>Tailwind</code> <code>Gemini</code> <code>Claude</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://chhun-mengheang-portfolio-v4.vercel.app/projects/thalias-app"><img src="https://chhun-mengheang-portfolio-v4.vercel.app/og/thalias-app.jpg" alt="Thalias Customer App"/></a>
-      <h3>📱 <a href="https://chhun-mengheang-portfolio-v4.vercel.app/projects/thalias-app">Thalias Customer App</a></h3>
-      <p>Food ordering, table reservations, a digital wallet, loyalty and memberships across the group's restaurants, in English and Khmer. 4.8★ on the App Store.</p>
-      <p><code>Flutter</code> <code>GetX</code> <code>Firebase</code> <code>ABA PayWay</code></p>
+      <a href="https://chhun-mengheang-portfolio-v4.vercel.app/projects/portfolio-mmxxvi"><img src="https://chhun-mengheang-portfolio-v4.vercel.app/og/portfolio-mmxxvi.jpg" alt="Portfolio MMXXVI"/></a>
+      <h3>🧩 <a href="https://chhunmengheang-portfolio-mmxxvi.vercel.app/">Portfolio MMXXVI</a></h3>
+      <p>A two-mode portfolio: a bento-grid dashboard for people and a full terminal for developers, with a command palette, light and dark themes and a built-in music player.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind</code> <code>shadcn/ui</code> <code>Motion</code></p>
     </td>
   </tr>
   <tr>
@@ -61,15 +60,15 @@ I'm Mengheang, a full-stack developer in Phnom Penh, Cambodia. I build the whole
       <p><code>Laravel</code> <code>React</code> <code>Inertia</code> <code>PostgreSQL</code> <code>Reverb</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://chhun-mengheang-portfolio-v4.vercel.app/projects/aba-mini-app"><img src="https://chhun-mengheang-portfolio-v4.vercel.app/og/aba-mini-app.jpg" alt="ABA Mini App"/></a>
-      <h3>🏦 <a href="https://chhun-mengheang-portfolio-v4.vercel.app/projects/aba-mini-app">Thalias ABA Mini App</a></h3>
-      <p>Thalias inside the ABA Mobile banking app: book a table, top up the wallet and order food, paying with ABA without leaving the bank app.</p>
-      <p><code>Vue 3</code> <code>Vuex</code> <code>ABA web bridge</code> <code>Sentry</code></p>
+      <a href="https://chhun-mengheang-portfolio-v4.vercel.app/projects/portfolio"><img src="https://chhun-mengheang-portfolio-v4.vercel.app/og/portfolio-v1.jpg" alt="Portfolio v1"/></a>
+      <h3>✨ <a href="https://chhun-mengheang-portfolio.vercel.app">Portfolio v1</a></h3>
+      <p>A creative portfolio with orbiting project thumbnails around the name, smooth scroll animations and a 3D touch.</p>
+      <p><code>Next.js</code> <code>GSAP</code> <code>Three.js</code></p>
     </td>
   </tr>
 </table>
 
-<p align="center"><a href="https://chhun-mengheang-portfolio-v4.vercel.app/#work"><b>See all 10 projects on my portfolio →</b></a></p>
+<p align="center"><a href="https://chhun-mengheang-portfolio-v4.vercel.app/#work"><b>See more projects on my portfolio →</b></a></p>
 
 ---
 
@@ -97,8 +96,7 @@ I'm Mengheang, a full-stack developer in Phnom Penh, Cambodia. I build the whole
 ## ✍️ Latest writing
 
 - [Building Kroma Studio, a free app that makes any video Khmer](https://chhun-mengheang-portfolio-v4.vercel.app/blog/building-kroma-studio)
-- [One set of rules, many apps](https://chhun-mengheang-portfolio-v4.vercel.app/blog/one-rules-many-apps)
-- [Accepting Cambodian phone numbers however people type them](https://chhun-mengheang-portfolio-v4.vercel.app/blog/cambodian-phone-numbers)
+- [More on my blog →](https://chhun-mengheang-portfolio-v4.vercel.app/blog)
 
 ---
 
